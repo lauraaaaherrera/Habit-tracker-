@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f5f1">
+  <title>Tracker de hábitos · 2027</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="top">
+      <div>
+        <p class="eyebrow">SEGUIMIENTO PERSONAL</p>
+        <h1>Mis hábitos</h1>
+        <p class="sub" id="month-label">Enero 2027</p>
+      </div>
+      <div class="month-nav" aria-label="Cambiar mes">
+        <button id="prev-month" aria-label="Mes anterior">‹</button>
+        <button id="next-month" aria-label="Mes siguiente">›</button>
+      </div>
+    </header>
+    <section class="notice" id="status" aria-live="polite">
+      Vista de diseño. La sincronización con Notion se activará al configurar el servicio seguro.
+    </section>
+    <section class="habits" id="habits"></section>
+    <footer>
+      <span>Los cuadrados representan los días del mes.</span>
+      <span>Los porcentajes se calculan según el objetivo de cada hábito.</span>
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

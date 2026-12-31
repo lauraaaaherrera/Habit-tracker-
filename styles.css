@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap');
+:root {
+  --bg:#f8f5f1; --paper:#fffdfa; --ink:#514c49; --muted:#9a918b;
+  --line:#eee7e0; --rose:#e9c7c9; --sage:#cbd8c6; --blue:#c9d8e5;
+  --lilac:#d8d0e7; --sand:#e9d8bd; --peach:#efcfba; --mint:#c9ded7;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"DM Sans",sans-serif}
+.shell{max-width:980px;margin:0 auto;padding:42px 24px 56px}
+.top{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:24px}
+.eyebrow{font-size:10px;letter-spacing:2px;color:var(--muted);font-weight:700;margin:0 0 9px}
+h1{font:700 clamp(30px,5vw,43px) "Manrope",sans-serif;margin:0;letter-spacing:-1.5px}
+.sub{color:var(--muted);margin:7px 0 0;font-size:14px}
+.month-nav{display:flex;gap:8px}
+button{border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:12px;width:40px;height:40px;font-size:24px;cursor:pointer}
+button:hover{background:#f1ebe5}
+.notice{background:#f1ebe5;border:1px solid var(--line);border-radius:12px;padding:12px 15px;color:#81766e;font-size:12px;line-height:1.5;margin-bottom:18px}
+.habits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.habit{background:var(--paper);border:1px solid var(--line);border-radius:17px;padding:17px 18px 16px;min-width:0}
+.habit-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}
+.name{font:600 15px "Manrope",sans-serif}
+.percent{font-size:12px;color:var(--muted);white-space:nowrap}
+.calendar{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.day{aspect-ratio:1;border-radius:4px;background:#f0ece8;min-width:0}
+.day.done{background:var(--habit-color)}
+.day.empty{visibility:hidden}
+.goal{margin-top:12px;font-size:11px;color:var(--muted)}
+footer{display:flex;justify-content:space-between;gap:12px;margin-top:18px;color:var(--muted);font-size:11px;line-height:1.5}
+@media(max-width:620px){.shell{padding:28px 15px}.habits{grid-template-columns:1fr}.habit{padding:15px}.calendar{gap:5px}footer{flex-direction:column}}
