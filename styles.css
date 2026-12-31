@@ -1,0 +1,56 @@
+*{box-sizing:border-box}
+:root{--bg:#fff;--paper:#fff;--ink:#494541;--muted:#a19890;--line:#eee9e4;--rose:#e7c4c6;--sage:#cbd8c5;--blue:#c9d8e5;--lilac:#d8d0e6;--sand:#e7d5b9;--peach:#edcdbb;--mint:#c8ddd5}
+html,body{min-height:100%;background:#fff}
+body{margin:0;color:var(--ink);font-family:"DM Sans",sans-serif;-webkit-font-smoothing:antialiased}
+.page{max-width:1320px;margin:0 auto;padding:28px 26px 20px}
+.masthead{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+h1{font:800 28px/1 Manrope,sans-serif;letter-spacing:-1px;margin:0}
+h1 span{color:#c79b91}
+.month-control{display:flex;align-items:center;gap:14px}
+.month-label{font:700 13px Manrope,sans-serif;min-width:105px;text-align:center}
+.nav-button{border:1px solid var(--line);background:#fff;width:29px;height:29px;border-radius:50%;font-size:19px;color:#8b8178;cursor:pointer;line-height:1;padding:0}
+.summary{display:flex;align-items:center;gap:14px;margin:0 0 20px;padding:10px 14px;background:#f7f5f2;border-radius:10px}
+.summary strong{font:700 15px Manrope,sans-serif;color:#66594f;min-width:36px}
+.summary-track{height:5px;flex:1;border-radius:10px;background:#e8e3dd;overflow:hidden}
+.summary-track span{display:block;width:0;height:100%;background:#a99b8b;border-radius:10px;transition:width .3s ease}
+.sync-state{display:flex;align-items:center;gap:6px;color:#8b8076;font-size:10px;white-space:nowrap}
+.sync-dot{display:block;width:7px;height:7px;border-radius:50%;background:#b8c9ae}
+.sync-state.error .sync-dot{background:#d59c96}
+.habit-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;align-items:stretch}
+.habit-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:13px 12px 11px;min-width:0;display:flex;flex-direction:column;box-shadow:0 2px 8px rgba(65,50,35,.025)}
+.habit-top{display:flex;align-items:flex-start;justify-content:space-between;gap:7px;margin-bottom:10px;min-height:38px}
+.habit-title-wrap{display:flex;align-items:flex-start;gap:7px;min-width:0;min-height:38px;flex:1}
+.habit-swatch{width:8px;height:8px;border-radius:50%;flex:none;margin-top:4px}
+.habit-name{font:600 12px/1.35 Manrope,sans-serif;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden;min-height:32.4px;max-height:32.4px}
+.habit-percent{font:700 11px Manrope,sans-serif;color:#80766e;white-space:nowrap;padding-top:2px}
+.weekdays,.calendar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.weekdays{margin-bottom:5px}
+.weekday{text-align:center;color:#aaa198;font-size:8px;line-height:1.2}
+.day{aspect-ratio:1;border-radius:3px;background:#f0ede8;min-width:0}
+.day.done{background:var(--habit-color)}
+.day.empty{visibility:hidden}
+.habit-foot{margin-top:9px;color:#81776f;font-size:10px;line-height:1.2;text-align:right}
+.loading-card,.empty-state{grid-column:1/-1;background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px;text-align:center;color:var(--muted);font-size:12px}
+.bottom{display:flex;justify-content:space-between;align-items:center;margin-top:13px;color:#aaa097;font-size:9px}
+.refresh-button{border:1px solid var(--line);background:#fff;color:#81776f;border-radius:50%;width:29px;height:29px;font-size:17px;cursor:pointer}
+.refresh-button:disabled{opacity:.5;cursor:default}
+@media(min-width:681px) and (max-width:1050px){
+ .page{padding:22px 18px 16px}
+ .habit-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:11px}
+ .habit-card{padding:11px 9px 9px}
+ .weekdays,.calendar{gap:3px}
+}
+@media(max-width:680px){
+ .page{padding:18px 12px 12px}
+ .masthead{margin-bottom:13px}
+ h1{font-size:24px}
+ .summary{margin-bottom:14px}
+ .habit-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ .habit-card{padding:10px 9px}
+ .habit-name{font-size:10px;min-height:27px;max-height:27px}
+ .habit-top,.habit-title-wrap{min-height:31px}
+ .weekdays,.calendar{gap:3px}
+ .weekday{font-size:7px}
+ .habit-foot{font-size:9px}
+}
+@media(max-width:360px){.habit-grid{grid-template-columns:1fr}}
